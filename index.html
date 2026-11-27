@@ -6,7 +6,8 @@
   <title>橘書道会 〜自作の歌をかな書作品に〜</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+
+<body class="activity-two-page activity-three-page">
 
   <!-- ローディング設定 -->
   <div id="loader" role="status" aria-label="読み込み中">
@@ -18,127 +19,368 @@
   </div>
   <noscript><style>#loader { display: none; } html.is-loading { overflow: auto; } html.is-loading main, html.is-loading footer { visibility: visible; }</style></noscript>
 
-   <!-- トップ画像 -->
+  <!-- メインセクション -->
   <main>
     <section>
       <div class="image-top">
-        <img src="/img/main-tachibana-syodokai-logo.jpg" alt="橘書道会ロゴ">
+        <img src="img/tachibana-syodokai-logo.jpg" alt="橘書道会ロゴ">
       </div>
 
-       <!--メニューリスト -->
+      <!-- メニューリスト -->
       <nav>
-        
-        <!-- ボタン レスポンシブ用-->
-          <button class="menu-trigger" id="js-hamburger">
-   
-            <!-- ボタン画像-->
-              <img src="/img/hamburger-icon.png" alt="ハンバーガーメニュー" class="hamburger-icon">
-        
-          </button>
+        <!-- ボタン レスポンシブ用 -->
+        <button class="menu-trigger" id="js-hamburger">
+          <!-- ボタン画像 -->
+          <img src="/img/hamburger-icon.png" alt="ハンバーガーメニュー" class="hamburger-icon">
+        </button>
 
         <ul class="nav-list" id="js-nav">
-          <li><a href="#syosouten">概要</a></li>
-          <li><a href="#mizugukikai">書窗展・錬成会</a></li>
-          <li><a href="#mizugukikai">古筆研究会</a></li>
-          <li><a href="#mizugukikai">各支部</a></li>
+          <li><a href="#om-practice"><ruby>書窗展<rp>（</rp><rt>しょそうてん</rt><rp>）</rp></ruby>・<ruby>夏季錬成会<rp>（</rp><rt>かきれんせいかい</rt><rp>）</rp></ruby></a></li>
+          <li><a href="#research">古筆研究会</a></li>
+          <li><a href="#branches">各支部</a></li>
           <li><a href="#magazine">月刊誌・書窗</a></li>
-          <li><a href="#magazine">お問い合わせ</a></li>
+          <li><a href="#activities">活動・実績</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
         </ul>
       </nav>
     </section>
 
-    <!--概要-->
-    <section class="section-space">
-      <div class="overview-container">
-        <div class="overview-text-group">
-          <h2 class="section-title">日本の素晴らしい文化を</h2>
-          <p>
-            橘書道会は、京都を中心に全国に会員を持つ書道会です。<br>
-            年に１度、『書窗展』という展覧会を京都市美術館で会員の作品発表会を行っています。展示会では、自分で作った短歌（自詠歌）を書作品にし展示しています。<br>
-            当サイトでは、日頃の橘書道会の活動を多くの方に知っていただく為に情報を発信しています。
+    <section class="om-activities" aria-label="橘書道会の活動紹介">
+
+
+      <!-- 概要 -->
+      <section id="syosouten" class="section-space-ex">
+        <div class="overview-container">
+          <div class="overview-text-group">
+            <h2 class="section-title">日本の素晴らしい文化を</h2>
+            <p>橘書道会は、昭和11(1936)年に故谷邊橘南先生によって設立され、自詠歌書の普及を目指されました。
+              自分で詠んだ短歌を書作品に仕上げるもので、その根幹には古典の仮名臨書を勉強した数々の努力があります。
+              作品は、年に一度の「書窗展」で展示し、皆様方に観ていただいております。 <br>
+              当サイトでは、日頃の橘書道会の活動を多くの方に知っていただくとともに、
+              皆様方にもぜひ自詠歌書の世界に足を踏み入れていただきたく発信しています。</p>
+          </div>
+
+          <div class="overview-image-group">
+            <img src="img/overview-img.jpg" alt="橘書道会 概要">
+          </div>
+        </div>
+      </section>
+
+      <!-- 書窗展・夏季錬成会 -->
+      <article class="om-event" id="om-practice">
+        <section class="section-space-ex">
+          <div class="overview-container">
+            <div class="overview-text-group">
+              <h2 class="section-title"><ruby>書窗展<rp>（</rp><rt>しょそうてん</rt><rp>）
+              </rp></ruby>・<ruby>夏季錬成会<rp>（</rp><rt>かきれんせいかい</rt><rp>）</rp></ruby>
+            </h2>
+              <p>
+                書窗展は、橘書道会の社中展として京都市京セラ美術館などで年に一回、３月下旬頃に開催しています。
+                日本で唯一の会員の自詠短歌を書作品にしたもので、当会の独自の取り組みになっています。<br>
+                夏季錬成会は、橘書道会の理事の技量向上を目的に始まり、今では会員の皆さんの毎年の昇段試験の添削指導や
+                難しい理事課題の添削などを中心に行い、会員が自由に意見を言ったり参加できる場となっています。<br>
+              </p>
+            </div>
+          </div>
+        </section>
+        <figure>
+          <div class="om-gallery">
+            <img src="img/syosoten-img-5.jpg" alt="書窗展（京都市京セラ美術館）の様子">
+          </div>
+          <figcaption>書窗展（京都市京セラ美術館）</figcaption>
+        </figure>
+      </article>
+
+      <!-- 書窗展・夏季錬成会 新着情報 -->
+      <section id="practice-news">
+        <div class="overview-container">
+          <div class="overview-text-group">
+            <h3 class="shincyaku-ex">
+              <ruby>書窗展<rp>（</rp><rt>しょそうてん</rt><rp>）</rp></ruby>・<ruby>夏季錬成会<rp>（</rp><rt>かきれんせいかい</rt><rp>）</rp></ruby> 新着情報
+            </h3>
+
+            <!-- 【残す受け皿】新着情報リストの枠組み・レイアウトを担当 -->
+            <div class="wp-news-slot" data-wp-slot="practice-news">
+              <!-- 【後から差し替えるエリア】WordPressの投稿データ（日付・タイトル・リンク）が入る場所 -->
+              <ul class="new-list">
+                <li><a href="#">新着情報1</a></li>
+                <li><a href="#">新着情報2</a></li>
+              </ul>
+              <!-- 【差し替えエリアここまで】 -->
+            </div>
+          </div>
+
+          <div class="overview-image-group">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/4kdNR5m56AY?si=KbhlzJ8VqHCvZqSO" title="YouTube video player"
+              frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- 古筆研究会「 水ぐき会 」 -->
+      <article class="om-event" id="research">
+        <section class="section-space-ex">
+          <div class="overview-container">
+            <div class="overview-text-group">
+              <h2 class="section-title">古筆研究会「 水ぐき会 」</h2>
+              <p>
+                橘書道会の有志で始まった水ぐき会は、古筆臨書と条幅・方形研究会の大きく二つの部門からなっています。
+                まず、年度ごとに古筆を一年かけて臨書の勉強を行います。<br>
+                そして第二部として、課題の短歌を各自の視点で散らし書きにして貼り出し、それをお互いに批評しあう形で進められます。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <figure>
+          <div class="om-gallery">
+            <img src="img/mizugukikai-img.jpg" alt="水ぐき会 臨書展の様子">
+          </div>
+          <figcaption>水ぐき会 (臨書展)</figcaption>
+        </figure>
+      </article>
+
+      <!-- 古筆研究会「 水ぐき会 」 新着情報 -->
+      <section id="mizuguki-news">
+        <div class="overview-container">
+          <div class="overview-text-group">
+            <h3 class="shincyaku-ex">
+              <ruby>水ぐき会<rp>（</rp><rt>みずぐきかい</rt><rp>）</rp></ruby> 新着情報
+            </h3>
+
+            <!-- 【残す受け皿】新着情報リストの枠組み・レイアウトを担当 -->
+            <div class="wp-news-slot" data-wp-slot="mizuguki-news">
+              <!-- 【後から差し替えるエリア】WordPressの投稿データ（水ぐき会・日付・タイトル・リンク）が入る場所 -->
+              <ul class="new-list">
+                <li><a href="#">新着情報1</a></li>
+                <li><a href="#">新着情報2</a></li>
+              </ul>
+              <!-- 【差し替えエリアここまで】 -->
+            </div>
+          </div>
+
+          <div class="overview-image-group">
+            <iframe class="youtube-video" src="https://www.youtube.com/embed/_8-FpEU8OPY?si=4ZRHJ2-SFBYDShH0"
+              title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
+              gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- 各支部 -->
+      <section id="branches" class="section-space-ex">
+        <div class="overview-container">
+          <div class="overview-text-group">
+            <h2 class="section-title">各支部</h2>
+            <p>
+              橘書道会の支部は全国で24ヶ所ございます。
+            </p>
+            <ul class="branch-list">
+              <li>京都府（神泉、寿、園部、洛南、初音、紫野、宇治、岡崎）</li>
+              <li>大阪府（花園）</li>
+              <li>滋賀県（湖西、滋賀）</li>
+              <li>東京（羽根木、けやき、小平）</li>
+              <li>静岡（富士、浜松）</li>
+              <li>島根（希風）</li>
+              <li>大分（春光）</li>
+              <li>佐賀（春光ニ）</li>
+              <li>福岡（橘正、若杉、長住）</li>
+              <li>岐阜（大垣）</li>
+              <li>兵庫（深江）</li>
+            </ul>
+
+            <p>
+              ご興味を持たれた方や、これから書道を始めたい方は<a href="#contact">こちら</a>
+              からお問い合わせください。
+            </p>
+          </div>
+
+          <div class="overview-image-group">
+            <img src="img/map-img.jpg" alt="各支部の画像">
+          </div>
+        </div>
+      </section>
+
+      <!-- 月刊誌・書窗 -->
+      <section id="magazine" class="section-space-ex">
+        <div class="overview-container magazine-section">
+          <div class="overview-text-group">
+            <h2 class="section-title">月刊誌「書窗（しょそう）」</h2>
+            <p>
+              橘書道会が毎月出している機関誌を「書窗」といいます。<br>
+              1956年11月に第1号が初代会長、田辺橘南先生をはじめ、數名の先生によって発刊されました。
+            </p>
+            <h3>書窗（しょそう）とは？</h3>
+            <p>
+              競書のお手本と昇級の結果を中心に仮名講座・文芸欄・支部便り・歌会詠草が掲載されています。<br>
+              季節によっては、新年会・書窗展・夏季錬成会の記事も掲載されています。その他に沢山の情報が掲載されています。
+            </p>
+          </div>
+          <div class="magazine-image-box">
+            <img src="img/syoso-img.jpg" alt="書窗の画像">
+          </div>
+        </div>
+      </section>
+
+      <!-- 主な活動・実績 -->
+      <section id="activities" aria-labelledby="activities-title">
+        <div class="activity-intro">
+          <h2 class="section-title" id="activities-title">主な活動・実績</h2>
+        </div>
+        <div class="overview-container activity-exhibition">
+          <div class="overview-text-group">
+            <h3 class="section-title">書窗展</h3>
+            <p>書窗展は、一年に一回の橘書道会全体の展覧会です。京都市京セラ美術館などで開催しています。</p>
+          </div>
+          <figure class="overview-image-group">
+            <div class="om-gallery">
+              <img src="img/syosoten-img-1.jpg" alt="書窗展の展示風景" loading="lazy">
+              <img src="img/syosoten-img-2.jpg" alt="書窗展の展示風景" loading="lazy">
+              <img src="img/syosoten-img-3.jpg" alt="書窗展の作品紹介" loading="lazy">
+            </div>
+            <figcaption>書窗展（京都市京セラ美術館）</figcaption>
+          </figure>
+        </div>
+
+        <div class="overview-container activity-exhibition">
+          <div class="overview-text-group">
+            <h3 class="section-title">水ぐき展</h3>
+            <p>水ぐき会として１年半に一度、嶋臺ギャラリーなどで古筆臨書展を開 催しています。</p>
+          </div>
+          <figure class="overview-image-group">
+            <div class="om-gallery">
+              <img src="img/activity-img-5.jpg" alt="水ぐき展 様子" loading="lazy">
+              <img src="img/activity-img-7.jpg" alt="水ぐき展 様子" loading="lazy">
+              <img src="img/activity-img-6.jpg" alt="水ぐき展 嶋臺ギャラリー" loading="lazy">
+            </div>
+            <figcaption>水ぐき展（嶋臺ギャラリー）</figcaption>
+          </figure>
+        </div>
+
+        <div class="overview-container activity-exhibition">
+          <div class="overview-text-group">
+            <h3 class="section-title">直筆の奉仕活動</h3>
+            <p>祇園祭占出山へ三十六歌仙の和歌をうちわに直筆する奉仕活動をおこなっております。</p>
+          </div>
+          <figure class="overview-image-group">
+            <div class="om-gallery">
+              <img src="img/activity-img-8.jpg" alt="占出山へ三十六歌仙和歌の奉仕活動">
+            </div>
+            <figcaption>占出山 三十六歌仙和歌 直筆活動(祇園祭)</figcaption>
+          </figure>
+        </div>
+
+        <div class="overview-container activity-exhibition">
+          <div class="overview-text-group">
+            <h3 class="section-title">SNBA（フランス国民美術協会展）出典</h3>
+            <p>水ぐき会として、フランス・パリのカルセール・ド・ルーブル（ルーブル宮殿内）で開催された
+              SNBA（フランス国民美術協会展）に古典臨書を中心に約10年間出展</p>
+          </div>
+          <figure class="overview-image-group">
+            <div class="om-gallery">
+              <img src="img/activity-img-2.jpg" alt="SNBA（フランス国民美術協会展）展示の様子" loading="lazy">
+              <img src="img/activity-img-1.jpg" alt="SNBA（フランス国民美術協会展）展示バナー" loading="lazy">
+              <img src="img/activity-img-9.jpg" alt="SNBA（フランス国民美術協会展）ルーヴル宮殿外観" loading="lazy">
+            </div>
+            <figcaption>水ぐき会 SNBA（フランス国民美術協会展）展示の様子（カルセール・ド・ルーブル）</figcaption>
+          </figure>
+        </div>
+
+        <div class="activity-photo-grid">
+          <figure><img src="img/activity-img-10.jpg" alt="夏季錬成会の様子" loading="lazy"><figcaption>夏季錬成会の様子</figcaption></figure>
+          <figure><img src="img/activity-img-11.jpg" alt="古筆研究会「水ぐき会」の様子" loading="lazy"><figcaption>古筆研究会「水ぐき会」の様子</figcaption></figure>
+        </div>
+
+        <div class="activity-intro activity-other">
+          <h2 class="section-title" id="other-activities-title">その他の活動</h2>
+          <ul>
+            <li>卒業証書への筆耕</li>
+            <li>各種揮毫や学童、老人ホームなどでの書道の指導</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- お問い合わせセクション -->
+      <section id="contact" class="contact-section">
+        <div class="contact-container">
+          <h2 class="section-title text-center">お問い合わせ</h2>
+          <p class="contact-lead text-center">
+            橘書道会への入会お申し込みや、活動に関するご質問などお気軽にお問い合わせください。
           </p>
-        </div>
 
-        <div class="overview-image-group">
-          <img src="/img/main-tachibana-syodokai-image-1.jpg" alt="メインページ 書道会の様子１">
-        </div>
-      </div>
+          <!-- 【残す受け皿】外側の枠・余白・デザインを担当 -->
+          <div class="contact-form-wrapper" data-wp-slot="contact-form">
 
-    </section>
+            <!-- 【後から差し替えるエリア】ここにWordPressのショートコード（[contact-form-7 ...]）が入る -->
+            <div class="cf7-replace-area">
+              <form action="#" method="POST" class="contact-form">
+                <!-- お名前 -->
+                <div class="form-group">
+                  <label for="name">お名前 <span class="required">必須</span></label>
+                  <input type="text" id="name" name="name" placeholder="例：山田 太郎" required>
+                </div>
 
-    <!-- 書窗展・錬成会 -->
-    <section id="syosouten" class="section-space-ex">
-      <div class="overview-container">
-        <div class="overview-text-group">
-          <h2 class="section-title">書窗展・錬成会</h2>
-          <p>
-            書窗展は、当橘書道会の社中展として年一回開催しています。<br>
-            会員の自詠短歌を自分の書作品にしたもので、当会独自の取り組みとなっています。<br>
-            夏季錬成会は、橘書道会の理事の技量向上を目的に始まりました。今日では、歌会、毎年の競書・昇段試験の添削指導・理事課題・臨書指導も行われ、最終日には初日に出来上がった短歌を半切条幅の書作品として講評なども行っています。
-          </p>
-        </div>
+                <!-- メールアドレス -->
+                <div class="form-group">
+                  <label for="email">メールアドレス <span class="required">必須</span></label>
+                  <input type="email" id="email" name="email" placeholder="例：example@domain.com" required>
+                </div>
 
-        <div class="overview-image-group">
-          <img src="/img/main-tachibana-syodokai-image-2.jpg" alt="メインページ 書道会の様子２">
-        </div>
-      </div>
-    </section>
+                <!-- お問い合わせ種別 -->
+                <div class="form-group">
+                  <label for="category">お問い合わせ種別</label>
+                  <select id="category" name="category">
+                    <option value="join">入会について</option>
+                    <option value="shosouten">書窗展について</option>
+                    <option value="magazine">月刊誌「書窗」について</option>
+                    <option value="other">その他のお問い合わせ</option>
+                  </select>
+                </div>
 
-    <!-- 古筆研究会・水ぐき会（新着情報あり） -->
-    <section id="mizugukikai" class="section-space-ex">
-      <div class="overview-container">
-        <div class="overview-text-group">
-          <h2 class="section-title">古筆研究会・水ぐき会</h2>
-          <p>
-            水ぐき会は、古筆臨書と条幅研究会の大きく二つの部門からなっています。年度ごとに古筆を一年かけて臨書の勉強を行います。<br> 
-            第二部として、予め案内にあった短歌を各自の視点で散らし書きにして貼り出しそれを批評し合う形式で進められます。
-          </p>
+                <!-- メッセージ本文 -->
+                <div class="form-group">
+                  <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+                  <textarea id="message" name="message" rows="5" placeholder="お問い合わせ内容をご入力ください" required></textarea>
+                </div>
 
-          <h3 class="shincyaku-ex">新着情報</h3>
-          <ul class="new-list">
-            <li><a href="#">新着情報1</a></li>
-            <li><a href="#">新着情報2</a></li>
-          </ul> 
-        </div>
+                <!-- 【任意・reCAPTCHA用スペース】v2チェックボックスや案内文を置く場合はここを活用 -->
+                <div class="form-recaptcha-area" data-wp-slot="recaptcha"></div>
 
-      <div class="overview-image-group">
-          <iframe class="youtube-video" src="https://www.youtube.com/embed/_8-FpEU8OPY?si=4ZRHJ2-SFBYDShH0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-      </div>
-    </section>
+                <!-- 送信ボタン -->
+                <div class="form-submit">
+                  <button type="submit" class="submit-btn">送信する</button>
+                </div>
 
-    <!-- 月刊誌・書窗 -->
-    <section id="magazine" class="section-space-ex">
-      <div class="overview-container magazine-section">
-        <div class="overview-text-group">
-          <h2 class="section-title">月刊誌・書窗</h2>
-          <p>
-            橘書道会が毎月出している機関誌を「書窗」といいます。<br>
-            1956年11月に第1号が初代会長、田辺橘南先生をはじめ、數名の先生によって発刊されました。
-          </p>
-          <h3>書窗とは？</h3>
-          <p>
-            競書のお手本と昇級の結果を中心に仮名講座・文芸欄・支部便り・歌会詠草が掲載されています。<br>
-            季節によっては、新年会・書窗展・夏季錬成会の記事も掲載されています。その他に沢山の情報が掲載されています。
-          </p>
+                <!-- 【送信結果スペース】送信完了・エラーメッセージ表示用の余白エリア -->
+                <div class="form-response-slot" data-wp-slot="response-output" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+            <!-- 【差し替えエリアここまで】 -->
+
+          </div>
         </div>
-        <div class="magazine-image-box">
-          <img src="/img/main-tachibana-syodokai-syoso-image.jpg" alt="書窗イメージ">
-        </div>
-      </div>
+      </section>
     </section>
   </main>
 
   <!-- フッター -->
   <footer>
-      <a href="#"><img src="/img/facebook-icon.png" alt="fecebook"></a>
-      <a href="#"><img src="/img/youtude-icon.png" alt="youtude"></a>
+    <ul class="nav-list" id="footer-nav">
+      <li><a href="#syosouten">概要</a></li>
+      <li><a href="#om-practice"><ruby>書窗展<rp>（</rp><rt>しょそうてん</rt><rp>）</rp></ruby>・<ruby>夏季錬成会<rp>（</rp><rt>かきれんせいかい</rt><rp>）</rp></ruby></a></li>
+      <li><a href="#research">古筆研究会</a></li>
+      <li><a href="#branches">各支部</a></li>
+      <li><a href="#magazine">月刊誌・書窗</a></li>
+      <li><a href="#activities">活動実績</a></li>
+    </ul>
 
-        <p class="copyright">&copy; TACHIBANA SYODOKAI All Rights Reserved.</p>
+    <a href="#"><img src="img/facebook-icon.png" alt="Facebook"></a>
+    <a href="#"><img src="img/youtude-icon.png" alt="YouTube"></a>
+
+    <p class="copyright">&copy; TACHIBANA SYODOKAI All Rights Reserved.</p>
   </footer>
 
   <script src="main.js"></script>
 </body>
 </html>
-
-
